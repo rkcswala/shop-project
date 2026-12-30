@@ -1,4 +1,4 @@
- const serverapi = "http://localhost:5000/api/"
+ const serverapi = "https://backend-ten-tau-36.vercel.app/api/"
 
 
  export default serverapi;
