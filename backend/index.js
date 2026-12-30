@@ -15,98 +15,103 @@ app.use(cors())
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+
 app.get('/', (req, res) => {
   res.send(`
-    
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>RK Saini - Server Status</title>
-   
-    style{
-    
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
-body {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #101820, #243b55);
-}
+    <style>
 
-.welcome-card {
-    width: 350px;
-    max-width: 90%;
-    padding: 35px 25px;
-    text-align: center;
-    background: linear-gradient(135deg, #ffffff, #e8f0ff);
-    border-radius: 20px;
-    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
-    transition: 0.3s;
-}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-.welcome-card:hover {
-    transform: translateY(-8px);
-}
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #101820, #243b55);
+        }
 
-.profile-img {
-    width: 120px;
-    height: 120px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid #2878ff;
-    margin-bottom: 15px;
-}
+        .welcome-card {
+            width: 350px;
+            max-width: 90%;
+            padding: 35px 25px;
+            text-align: center;
+            background: linear-gradient(135deg, #ffffff, #e8f0ff);
+            border-radius: 20px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
 
-.welcome-card h2 {
-    color: #222;
-    margin-bottom: 15px;
-}
+        .welcome-card:hover {
+            transform: translateY(-8px);
+        }
 
-.welcome-card p {
-    color: #555;
-    margin-bottom: 15px;
-}
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #2878ff;
+            margin-bottom: 15px;
+        }
 
-.server-status {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: #d9fbe5;
-    color: #07853a;
-    padding: 12px 20px;
-    border-radius: 30px;
-    margin: 15px 0;
-    font-weight: bold;
-}
+        .welcome-card h2 {
+            color: #222;
+            margin-bottom: 15px;
+        }
 
-.active-dot {
-    width: 11px;
-    height: 11px;
-    background: #08b84a;
-    border-radius: 50%;
-    box-shadow: 0 0 10px #08b84a;
-}
+        .welcome-card p {
+            color: #555;
+            margin-bottom: 15px;
+        }
 
-.welcome-card h3 {
-    color: #2878ff;
-    margin: 15px 0;
-}
+        .server-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #d9fbe5;
+            color: #07853a;
+            padding: 12px 20px;
+            border-radius: 30px;
+            margin: 15px 0;
+            font-weight: bold;
+        }
 
-.footer-text {
-    font-weight: bold;
-}
+        .active-dot {
+            width: 11px;
+            height: 11px;
+            background: #08b84a;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #08b84a;
+        }
 
-    }
+        .welcome-card h3 {
+            color: #2878ff;
+            margin: 15px 0;
+        }
+
+        .footer-text {
+            font-weight: bold;
+        }
+
+    </style>
+
 </head>
+
 <body>
 
     <div class="welcome-card">
@@ -135,10 +140,12 @@ body {
     </div>
 
 </body>
+
 </html>
 
-    `)
-})
+  `);
+});
+
 
 
 app.use('/api', userRoute)
