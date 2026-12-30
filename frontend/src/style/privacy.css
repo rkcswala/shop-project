@@ -1,0 +1,110 @@
+.privacy-page {
+  background: #f7f8fc;
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+.privacy-hero {
+  background: linear-gradient(135deg, #ff5722, #ff784e);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.privacy-icon {
+  font-size: 45px;
+  margin-bottom: 12px;
+}
+
+.privacy-hero h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.privacy-hero p {
+  font-size: 16px;
+  margin: 0;
+}
+
+.privacy-container {
+  max-width: 950px;
+  margin: 35px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.privacy-date {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.privacy-section {
+  margin-bottom: 28px;
+}
+
+.privacy-section h2,
+.privacy-contact h2 {
+  color: #ff5722;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.privacy-section p,
+.privacy-contact p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.privacy-section ul {
+  padding-left: 25px;
+  color: #555;
+  line-height: 2;
+}
+
+.privacy-contact {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: #fff4ef;
+  padding: 22px;
+  border-radius: 10px;
+  color: #ff5722;
+}
+
+.privacy-contact > svg {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.privacy-contact p {
+  margin: 7px 0;
+}
+
+@media (max-width: 600px) {
+  .privacy-hero {
+    padding: 45px 15px;
+  }
+
+  .privacy-hero h1 {
+    font-size: 28px;
+  }
+
+  .privacy-container {
+    margin: 20px 12px;
+    padding: 20px;
+  }
+
+  .privacy-section h2,
+  .privacy-contact h2 {
+    font-size: 18px;
+  }
+
+  .privacy-contact {
+    gap: 12px;
+    padding: 15px;
+  }
+}

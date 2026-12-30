@@ -1,0 +1,121 @@
+
+
+.women-page {
+  padding: 40px;
+  width: 100%;
+  min-height: 100vh;
+  background: #faf7f8;
+  padding-bottom: 50px;
+}
+
+.women-products {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.women-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0,0,0,.08);
+  transition: .3s;
+}
+
+.women-card:hover {
+  transform: translateY(-7px);
+}
+
+
+
+.women-image {
+  height: 260px;
+  position: relative;
+  overflow: hidden;
+}
+
+.women-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.women-card:hover .women-image img {
+  transform: scale(1.08);
+}
+
+.women-info {
+  padding: 18px;
+}
+
+.women-info h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.women-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.women-bottom h4 {
+  font-size: 20px;
+  color: #e91e63;
+}
+
+.women-bottom button {
+  background: #222;
+  color: white;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.p1{
+  cursor: pointer;
+  color: #ff5722;
+  text-decoration: underline;
+  
+}
+
+.p1:hover{
+  color: rgb(52, 52, 239);
+}
+.women-no-products {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px;
+}
+
+/* Responsive */
+
+@media(max-width: 1000px) {
+  .women-products {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media(max-width: 700px) {
+  .women-products {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .women-banner h1 {
+    font-size: 32px;
+  }
+
+  .women-image {
+    height: 200px;
+  }
+}
+
+@media(max-width: 450px) {
+  .women-products {
+    grid-template-columns: 1fr;
+  }
+}

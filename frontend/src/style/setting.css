@@ -1,0 +1,148 @@
+.setting-page {
+  min-height: 100vh;
+  background: #f7f8fc;
+  padding-bottom: 40px;
+}
+
+.setting-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 18px 6%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.setting-header button {
+  border: none;
+  background: #fff0e9;
+  color: #ff5722;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.setting-header h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.setting-container {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.setting-title {
+  margin-bottom: 25px;
+}
+
+.setting-title h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.setting-title p {
+  color: #777;
+}
+
+.setting-group {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 22px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.setting-group h3 {
+  font-size: 17px;
+  margin: 0 0 12px;
+  color: #ff5722;
+}
+
+.setting-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 17px 5px;
+  border-bottom: 1px solid #eee;
+  text-decoration: none;
+  color: #222;
+  cursor: pointer;
+}
+
+.setting-item:last-child {
+  border-bottom: none;
+}
+
+.setting-item-icon {
+  color: #ff5722;
+  font-size: 20px;
+  min-width: 22px;
+}
+
+.setting-item div {
+  flex: 1;
+}
+
+.setting-item h4 {
+  margin: 0 0 5px;
+  font-size: 15px;
+}
+
+.setting-item p {
+  margin: 0;
+  color: #888;
+  font-size: 13px;
+}
+
+.setting-arrow {
+  color: #999;
+  font-size: 14px;
+}
+
+.setting-item input {
+  width: 18px;
+  height: 18px;
+  accent-color: #ff5722;
+  cursor: pointer;
+}
+
+.logout-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #fff0f0;
+  color: #e53935;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background: #ffe0e0;
+}
+
+@media (max-width: 600px) {
+  .setting-container {
+    margin: 22px auto;
+    padding: 0 12px;
+  }
+
+  .setting-title h1 {
+    font-size: 23px;
+  }
+
+  .setting-group {
+    padding: 15px;
+  }
+
+  .setting-item {
+    gap: 12px;
+  }
+}

@@ -1,0 +1,163 @@
+
+.about-page {
+  width: 100%;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+/* Hero */
+.about-hero {
+  min-height: 300px;
+  background: linear-gradient(
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)
+  ),
+  url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 40px 20px;
+}
+
+.about-hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  font-size: 17px;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.about-hero button,
+.about-content button {
+  background: #ff6b35;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+/* About */
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 8%;
+}
+
+.about-image,
+.about-content {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.about-content h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+/* Mission */
+.mission-section {
+  display: flex;
+  gap: 25px;
+  padding: 40px 8%;
+  background: #f7f7f7;
+}
+
+.mission-card {
+  flex: 1;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.mission-card h2 {
+  color: #ff6b35;
+  margin-bottom: 15px;
+}
+
+/* Choose Us */
+.choose-section {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.choose-section h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.choose-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.choose-card {
+  padding: 25px 15px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.choose-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.choose-card span {
+  font-size: 35px;
+}
+
+.choose-card h3 {
+  margin: 15px 0;
+}
+
+.choose-card p {
+  color: #777;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-container,
+  .mission-section {
+    flex-direction: column;
+  }
+
+  .choose-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-hero h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .choose-container {
+    grid-template-columns: 1fr;
+  }
+}

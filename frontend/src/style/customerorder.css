@@ -1,0 +1,293 @@
+
+.order-page {
+  padding: 30px 6%;
+  min-height: 100vh;
+  background: #f7f7f7;
+}
+
+/* Header */
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.order-header h1 {
+  font-size: 28px;
+  color: #222;
+}
+
+.order-header p {
+  color: gray;
+  margin-top: 7px;
+}
+
+.order-header button,
+.empty-orders button {
+  background: #ff5722;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Count */
+
+.order-count {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* Filter */
+
+.order-filter {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.order-filter button {
+  padding: 9px 17px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.order-filter button.active {
+  background: #ff5722;
+  color: white;
+  border-color: #ff5722;
+}
+
+/* Order Card */
+
+.order-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px #0000000d;
+}
+
+.order-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.order-card-top h3 {
+  font-size: 16px;
+}
+
+.order-card-top p {
+  color: gray;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* Status */
+
+.status {
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  background: #fff0d5;
+  color: #b77900;
+}
+
+.status.shipped {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.status.delivered {
+  background: #e1f7e9;
+  color: green;
+}
+
+.status.cancelled {
+  background: #ffebee;
+  color: red;
+}
+
+.status.processing {
+  background: #fff0d5;
+  color: #b77900;
+}
+
+/* Product */
+
+.order-product {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.order-product img {
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+  border: 1px solid #eee;
+  border-radius: 7px;
+  padding: 5px;
+}
+
+.product-info h3 {
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+.product-info p {
+  color: gray;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+/* Footer */
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 18px;
+}
+
+.order-footer p {
+  color: gray;
+  margin-bottom: 7px;
+}
+
+.order-footer button {
+  background: #fff0eb;
+  color: #ff5722;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Empty */
+
+.empty-orders {
+  background: white;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.empty-orders svg {
+  font-size: 45px;
+  color: #ff5722;
+}
+
+.empty-orders h2 {
+  margin: 15px 0 8px;
+}
+
+.empty-orders p {
+  color: gray;
+}
+
+.empty-orders button {
+  margin-top: 18px;
+}
+
+/* Modal */
+
+.order-modal {
+  position: fixed;
+  inset: 0;
+  background: #0009;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  z-index: 1000;
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 450px;
+  max-height: 85vh;
+  overflow-y: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.modal-content h2 {
+  margin-bottom: 20px;
+}
+
+.modal-content p {
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.modal-content hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 15px 0;
+}
+
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  border: none;
+  background: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.modal-product {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+/* Responsive */
+
+@media(max-width: 600px) {
+
+  .order-page {
+    padding: 20px 4%;
+  }
+
+  .order-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .order-card-top {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .order-product img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .order-footer {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+}
