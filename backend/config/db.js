@@ -3,9 +3,7 @@ import mongoose from "mongoose";
 const DBconnection = async () => {
   try {
 
-    await mongoose.connect(process.env.DB_CONNECTION, {
-      serverSelectionTimeoutMS: 9000
-    });
+    await mongoose.connect(process.env.DB_CONNECTION);
     console.log('Db connected successfully 👍');
 
   } catch (error) {
