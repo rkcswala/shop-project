@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import {
   FaHome, FaBox, FaShoppingCart, FaUsers,
   FaChartLine, FaCog, FaSignOutAlt,
-  FaSearch, FaBell, FaBars, FaTimes, FaUserShield, FaEye, FaEyeSlash
+  FaSearch, FaBars, FaTimes, FaUserShield, FaEye, FaEyeSlash
 
 
 } from 'react-icons/fa';

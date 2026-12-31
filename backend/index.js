@@ -153,17 +153,6 @@ app.get('/', (req, res) => {
   `);
 });
 
-const db = async (req,res) => {
-    try {
-         DBconnection()
-
-    } catch (error) {
-        res.status(500).json({
-            success:false,
-            message:error.message
-        })
-    }
-}
 
 
 app.use('/api', userRoute)
@@ -177,7 +166,8 @@ const port = process.env.PORT || 5100;
 
 app.listen(port, () => {
   console.log(`server is running on port ${port} 👍`);
- db()
+  DBconnection()
+
 })
 
 
