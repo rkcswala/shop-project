@@ -11,9 +11,16 @@ import orderRoute from './Routes/orderRoute.js'
 import adminRoute from './Routes/adminRoute.js'
 
 const app = express()
-app.use(cors())
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
+app.use(cors({
+  origin: [
+    "https://shop-project-black.vercel.app/",
+    "https://shop-project-g5z6.vercel.app/"
+  ],
+  methods: ["GET", "POST", "PUT", "DELETE"],
+  credentials: true
+}));
 
 
 app.get('/', (req, res) => {
