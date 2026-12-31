@@ -14,17 +14,17 @@ const app = express()
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(cors({
-  origin: [
-    "https://shop-project-black.vercel.app/",
-    "https://shop-project-g5z6.vercel.app/"
-  ],
-  methods: ["GET", "POST", "PUT", "DELETE"],
-  credentials: true
+    origin: [
+        "https://shop-project-black.vercel.app/",
+        "https://shop-project-g5z6.vercel.app/"
+    ],
+    methods: ["GET", "POST", "PUT", "DELETE"],
+    credentials: true
 }));
 
 
 app.get('/', (req, res) => {
-  res.send(`
+    res.send(`
 
 <!DOCTYPE html>
 <html lang="en">
@@ -163,12 +163,12 @@ app.use('/api', adminRoute)
 
 
 const port = process.env.PORT || 5100;
- DBconnection()
+
 
 
 app.listen(port, () => {
-  console.log(`server is running on port ${port} 👍`);
- 
+    console.log(`server is running on port ${port} 👍`);
+    DBconnection()
 })
 
 
