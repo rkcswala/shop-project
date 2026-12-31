@@ -163,11 +163,12 @@ app.use('/api', adminRoute)
 
 
 const port = process.env.PORT || 5100;
+ DBconnection()
+
 
 app.listen(port, () => {
   console.log(`server is running on port ${port} 👍`);
-  DBconnection()
-
+ 
 })
 
 
